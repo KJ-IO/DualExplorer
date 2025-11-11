@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<Config>
+	<LeftPath>F:\UniMagic\5th</LeftPath>
+
+	<RightPath>E:\VRC\VRCS</RightPath>
+
+	<AllowedExtensions>
+		<Extension>.png</Extension>
+	</AllowedExtensions>
+</Config>
